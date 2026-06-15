@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 
 export type AttendanceHubTab = { id: string; label: string };
+           
 
 /**
  * Top tab navigation for Timesheet / attendance (same shell pattern as {@link RequestsHubShell}).
